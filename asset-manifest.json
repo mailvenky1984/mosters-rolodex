@@ -1,16 +1,16 @@
 {
   "files": {
-    "main.css": "/mailvenky1984/mosters-rolodex/static/css/main.f7d0a3dd.css",
-    "main.js": "/mailvenky1984/mosters-rolodex/static/js/main.13a11955.js",
-    "static/js/453.fd2f0c4a.chunk.js": "/mailvenky1984/mosters-rolodex/static/js/453.fd2f0c4a.chunk.js",
-    "static/media/logo.svg": "/mailvenky1984/mosters-rolodex/static/media/logo.6ce24c58023cc2f8fd88fe9d219db6c6.svg",
-    "index.html": "/mailvenky1984/mosters-rolodex/index.html",
-    "main.f7d0a3dd.css.map": "/mailvenky1984/mosters-rolodex/static/css/main.f7d0a3dd.css.map",
-    "main.13a11955.js.map": "/mailvenky1984/mosters-rolodex/static/js/main.13a11955.js.map",
-    "453.fd2f0c4a.chunk.js.map": "/mailvenky1984/mosters-rolodex/static/js/453.fd2f0c4a.chunk.js.map"
+    "main.css": "/mosters-rolodex/static/css/main.f7d0a3dd.css",
+    "main.js": "/mosters-rolodex/static/js/main.a2ac1892.js",
+    "static/js/453.fd2f0c4a.chunk.js": "/mosters-rolodex/static/js/453.fd2f0c4a.chunk.js",
+    "static/media/logo.svg": "/mosters-rolodex/static/media/logo.6ce24c58023cc2f8fd88fe9d219db6c6.svg",
+    "index.html": "/mosters-rolodex/index.html",
+    "main.f7d0a3dd.css.map": "/mosters-rolodex/static/css/main.f7d0a3dd.css.map",
+    "main.a2ac1892.js.map": "/mosters-rolodex/static/js/main.a2ac1892.js.map",
+    "453.fd2f0c4a.chunk.js.map": "/mosters-rolodex/static/js/453.fd2f0c4a.chunk.js.map"
   },
   "entrypoints": [
     "static/css/main.f7d0a3dd.css",
-    "static/js/main.13a11955.js"
+    "static/js/main.a2ac1892.js"
   ]
 }
