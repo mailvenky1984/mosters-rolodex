@@ -55,7 +55,7 @@ class App extends Component {
           e=>this.setState({searchField: e.target.value},()=> console.log(this.state))
           }/> */}
 
-        <h1>Monsters Rolodex</h1>
+        <h1>Monsters Rolodex Feb 2026</h1>
         <SearchBox
           placeholder="search monsters"
           handleChange={this.handleChange}
